@@ -1213,4 +1213,10 @@ class MawaqitTvLocalizationsSr extends MawaqitTvLocalizations {
 
   @override
   String get menu => 'Menu';
+
+  @override
+  String get hayyaAlaSalah => 'حَيَّ عَلَى الصَّلَاةِ';
+
+  @override
+  String get qadQamatiSalah => 'قَدْ قَامَتِ الصَّلَاةُ';
 }

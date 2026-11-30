@@ -695,5 +695,7 @@
   "liveBadge": "مباشر",
   "khutbahInProgress": "الخطبة جارية · الرجاء الإنصات",
   "streamPoorQuality": "جودة البث ضعيفة. يرجى الانتظار...",
-  "menu": "القائمة"
+  "menu": "القائمة",
+  "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ"
 }

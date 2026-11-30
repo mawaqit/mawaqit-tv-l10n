@@ -696,5 +696,7 @@
   "liveBadge": "EN DIRECT",
   "khutbahInProgress": "Khoutba en cours · merci d’écouter en silence",
   "streamPoorQuality": "Qualité du direct faible. Veuillez patienter...",
-  "menu": "Menu"
+  "menu": "Menu",
+  "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ"
 }

@@ -714,5 +714,13 @@
   "menu": "Menu",
   "@menu": {
     "description": "Hint on the live stream screen: the remote opens the menu"
+  },
+  "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
+  "@hayyaAlaSalah": {
+    "description": "Call of the adhan shown in Arabic on the adhan screen, whatever the app language. Keep it in Arabic in every language."
+  },
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
+  "@qadQamatiSalah": {
+    "description": "Call of the iqama shown in Arabic on the iqama screen, whatever the app language. Keep it in Arabic in every language."
   }
 }
