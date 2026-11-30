@@ -1255,4 +1255,61 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get onboardingDoneMessage => 'Votre écran est prêt. Ouverture des horaires de prière…';
+
+  @override
+  String get liveBadge => 'EN DIRECT';
+
+  @override
+  String get khutbahInProgress => 'Khoutba en cours · merci d’écouter en silence';
+
+  @override
+  String get streamPoorQuality => 'Qualité du direct faible. Veuillez patienter...';
+
+  @override
+  String get menu => 'Menu';
+
+  @override
+  String get athkarMorningTitle => 'Adhkar du matin';
+
+  @override
+  String get athkarEveningTitle => 'Adhkar du soir';
+
+  @override
+  String get athkarIstighfar => 'Istighfār';
+
+  @override
+  String get athkarTahlil => 'Tahlīl';
+
+  @override
+  String get athkarTasbih => 'Tasbīḥ';
+
+  @override
+  String get athkarAyatAlKursi => 'Āyat al-Kursī';
+
+  @override
+  String get athkarSuratAlIkhlas => 'Sourate Al-Ikhlâs';
+
+  @override
+  String get athkarSuratAlFalaq => 'Sourate Al-Falaq';
+
+  @override
+  String get athkarSuratAnNas => 'Sourate An-Nâs';
+
+  @override
+  String get athkarSayyidAlIstighfar => 'Sayyid al-Istighfār';
+
+  @override
+  String get athkarMorningDhikr => 'Dhikr du matin';
+
+  @override
+  String get athkarEveningDhikr => 'Dhikr du soir';
+
+  @override
+  String get athkarDhikr => 'Dhikr';
+
+  @override
+  String get hayyaAlaSalah => 'حَيَّ عَلَى الصَّلَاةِ';
+
+  @override
+  String get qadQamatiSalah => 'قَدْ قَامَتِ الصَّلَاةُ';
 }
