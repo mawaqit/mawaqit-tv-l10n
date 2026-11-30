@@ -750,5 +750,13 @@
   "athkarDhikr": "Dhikr",
   "@athkarDhikr": {
     "description": "Name of a generic dhikr on the athkar screen"
+  },
+  "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
+  "@hayyaAlaSalah": {
+    "description": "Call of the adhan shown in Arabic on the adhan screen, whatever the app language. Keep it in Arabic in every language."
+  },
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
+  "@qadQamatiSalah": {
+    "description": "Call of the iqama shown in Arabic on the iqama screen, whatever the app language. Keep it in Arabic in every language."
   }
 }
