@@ -1312,4 +1312,10 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get qadQamatiSalah => 'قَدْ قَامَتِ الصَّلَاةُ';
+
+  @override
+  String get newDesignV2 => 'Nouveau design (v2)';
+
+  @override
+  String get newDesignV2Description => 'Aperçu du nouveau design de l\'écran d\'accueil';
 }

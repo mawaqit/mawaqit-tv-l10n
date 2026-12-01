@@ -297,7 +297,7 @@ class MawaqitTvLocalizationsAr extends MawaqitTvLocalizations {
   String get duhaTime => 'وقت الضحى';
 
   @override
-  String get reset => 'إعاده';
+  String get reset => 'إعادة';
 
   @override
   String get mosqueNotFoundMessage => 'عذراً، لم يتم العثور على المسجد الخاص بك، أو قد يكون غير موجود أو معطل مؤقتاً.';
@@ -1315,4 +1315,10 @@ class MawaqitTvLocalizationsAr extends MawaqitTvLocalizations {
 
   @override
   String get qadQamatiSalah => 'قَدْ قَامَتِ الصَّلَاةُ';
+
+  @override
+  String get newDesignV2 => 'التصميم الجديد (v2)';
+
+  @override
+  String get newDesignV2Description => 'معاينة التصميم الجديد للشاشة الرئيسية';
 }

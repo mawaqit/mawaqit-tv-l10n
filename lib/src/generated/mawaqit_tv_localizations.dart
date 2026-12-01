@@ -2734,6 +2734,18 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'قَدْ قَامَتِ الصَّلَاةُ'**
   String get qadQamatiSalah;
+
+  /// Settings: switch that turns the new (v2) design of the app on or off.
+  ///
+  /// In en, this message translates to:
+  /// **'New design (v2)'**
+  String get newDesignV2;
+
+  /// Settings: line under the new design (v2) switch.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview the new home screen design'**
+  String get newDesignV2Description;
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {
