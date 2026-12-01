@@ -725,5 +725,7 @@
   "athkarEveningDhikr": "Dhikr du soir",
   "athkarDhikr": "Dhikr",
   "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
-  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ"
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
+  "newDesignV2": "Nouveau design (v2)",
+  "newDesignV2Description": "Aperçu du nouveau design de l'écran d'accueil"
 }

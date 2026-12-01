@@ -137,7 +137,7 @@
   "shuruk": "الشروق",
   "duha": "الضحى",
   "duhaTime": "وقت الضحى",
-  "reset": "إعاده",
+  "reset": "إعادة",
   "mosqueNotFoundMessage": "عذراً، لم يتم العثور على المسجد الخاص بك، أو قد يكون غير موجود أو معطل مؤقتاً.",
   "noInternetMessage": "لا يمكن الاتصال بالإنترنت. الرجاء التحقق من الاتصال بالإنترنت والمحاولة مرة أخرى. هل Wifi أو Ethernet متصل؟",
   "error": "خطأ",
@@ -724,5 +724,7 @@
   "athkarEveningDhikr": "ذكر المساء",
   "athkarDhikr": "ذكر",
   "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
-  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ"
+  "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
+  "newDesignV2": "التصميم الجديد (v2)",
+  "newDesignV2Description": "معاينة التصميم الجديد للشاشة الرئيسية"
 }

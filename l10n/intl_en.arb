@@ -843,5 +843,13 @@
   "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
   "@qadQamatiSalah": {
     "description": "Call of the iqama shown in Arabic on the iqama screen, whatever the app language. Keep it in Arabic in every language."
+  },
+  "newDesignV2": "New design (v2)",
+  "@newDesignV2": {
+    "description": "Settings: switch that turns the new (v2) design of the app on or off."
+  },
+  "newDesignV2Description": "Preview the new home screen design",
+  "@newDesignV2Description": {
+    "description": "Settings: line under the new design (v2) switch."
   }
 }
