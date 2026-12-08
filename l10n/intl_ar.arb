@@ -726,5 +726,12 @@
   "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
   "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
   "newDesignV2": "التصميم الجديد (v2)",
-  "newDesignV2Description": "معاينة التصميم الجديد للشاشة الرئيسية"
+  "newDesignV2Description": "معاينة التصميم الجديد للشاشة الرئيسية",
+  "quranHoly": "القرآن الكريم",
+  "quranListen": "استماع",
+  "quranListenDesc": "استمع إلى كل سورة بصوت القراء.",
+  "quranRead": "قراءة",
+  "quranReadDesc": "افتح المصحف صفحةً صفحة.",
+  "quranContinue": "متابعة",
+  "quranMushafPage": "المصحف · صفحة {page}"
 }

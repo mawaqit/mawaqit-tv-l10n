@@ -727,5 +727,12 @@
   "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
   "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
   "newDesignV2": "Nouveau design (v2)",
-  "newDesignV2Description": "Aperçu du nouveau design de l'écran d'accueil"
+  "newDesignV2Description": "Aperçu du nouveau design de l'écran d'accueil",
+  "quranHoly": "Saint Coran",
+  "quranListen": "Écouter",
+  "quranListenDesc": "Écoutez chaque sourate récitée.",
+  "quranRead": "Lire",
+  "quranReadDesc": "Ouvrez le mushaf, page par page.",
+  "quranContinue": "Reprendre",
+  "quranMushafPage": "Mushaf · page {page}"
 }

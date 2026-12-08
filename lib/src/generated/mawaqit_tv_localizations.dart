@@ -2746,6 +2746,48 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'Preview the new home screen design'**
   String get newDesignV2Description;
+
+  /// Quran home (v2): subtitle under the Arabic title.
+  ///
+  /// In en, this message translates to:
+  /// **'Holy Quran'**
+  String get quranHoly;
+
+  /// No description provided for @quranListen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get quranListen;
+
+  /// No description provided for @quranListenDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Hear every surah, recited.'**
+  String get quranListenDesc;
+
+  /// No description provided for @quranRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get quranRead;
+
+  /// No description provided for @quranReadDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Open the mushaf, page by page.'**
+  String get quranReadDesc;
+
+  /// No description provided for @quranContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get quranContinue;
+
+  /// Quran home (v2): last page read, on the Continue button.
+  ///
+  /// In en, this message translates to:
+  /// **'Mushaf · page {page}'**
+  String quranMushafPage(int page);
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {
