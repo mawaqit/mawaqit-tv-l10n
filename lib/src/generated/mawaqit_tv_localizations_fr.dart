@@ -1318,4 +1318,27 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'Aperçu du nouveau design de l\'écran d\'accueil';
+
+  @override
+  String get quranHoly => 'Saint Coran';
+
+  @override
+  String get quranListen => 'Écouter';
+
+  @override
+  String get quranListenDesc => 'Écoutez chaque sourate récitée.';
+
+  @override
+  String get quranRead => 'Lire';
+
+  @override
+  String get quranReadDesc => 'Ouvrez le mushaf, page par page.';
+
+  @override
+  String get quranContinue => 'Reprendre';
+
+  @override
+  String quranMushafPage(int page) {
+    return 'Mushaf · page $page';
+  }
 }

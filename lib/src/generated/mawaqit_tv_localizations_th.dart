@@ -1318,4 +1318,27 @@ class MawaqitTvLocalizationsTh extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'Preview the new home screen design';
+
+  @override
+  String get quranHoly => 'Holy Quran';
+
+  @override
+  String get quranListen => 'Listen';
+
+  @override
+  String get quranListenDesc => 'Hear every surah, recited.';
+
+  @override
+  String get quranRead => 'Read';
+
+  @override
+  String get quranReadDesc => 'Open the mushaf, page by page.';
+
+  @override
+  String get quranContinue => 'Continue';
+
+  @override
+  String quranMushafPage(int page) {
+    return 'Mushaf · page $page';
+  }
 }

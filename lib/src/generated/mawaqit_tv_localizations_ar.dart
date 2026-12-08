@@ -1321,4 +1321,27 @@ class MawaqitTvLocalizationsAr extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'معاينة التصميم الجديد للشاشة الرئيسية';
+
+  @override
+  String get quranHoly => 'القرآن الكريم';
+
+  @override
+  String get quranListen => 'استماع';
+
+  @override
+  String get quranListenDesc => 'استمع إلى كل سورة بصوت القراء.';
+
+  @override
+  String get quranRead => 'قراءة';
+
+  @override
+  String get quranReadDesc => 'افتح المصحف صفحةً صفحة.';
+
+  @override
+  String get quranContinue => 'متابعة';
+
+  @override
+  String quranMushafPage(int page) {
+    return 'المصحف · صفحة $page';
+  }
 }

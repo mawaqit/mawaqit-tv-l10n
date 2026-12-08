@@ -851,5 +851,23 @@
   "newDesignV2Description": "Preview the new home screen design",
   "@newDesignV2Description": {
     "description": "Settings: line under the new design (v2) switch."
+  },
+  "quranHoly": "Holy Quran",
+  "@quranHoly": {
+    "description": "Quran home (v2): subtitle under the Arabic title."
+  },
+  "quranListen": "Listen",
+  "quranListenDesc": "Hear every surah, recited.",
+  "quranRead": "Read",
+  "quranReadDesc": "Open the mushaf, page by page.",
+  "quranContinue": "Continue",
+  "quranMushafPage": "Mushaf · page {page}",
+  "@quranMushafPage": {
+    "description": "Quran home (v2): last page read, on the Continue button.",
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
   }
 }
