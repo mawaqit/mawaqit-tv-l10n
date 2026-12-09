@@ -2800,6 +2800,24 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'Download all'**
   String get quranDownloadAll;
+
+  /// Quran (v2): playback speed button of the player.
+  ///
+  /// In en, this message translates to:
+  /// **'Speed'**
+  String get quranSpeed;
+
+  /// Quran (v2): number of verses of the playing surah.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} verses'**
+  String quranVerses(String count);
+
+  /// Quran (v2): player download button while the surah downloads, followed by the percentage.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading'**
+  String get quranDownloading;
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {

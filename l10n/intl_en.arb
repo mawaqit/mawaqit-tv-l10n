@@ -877,5 +877,22 @@
   "quranDownloadAll": "Download all",
   "@quranDownloadAll": {
     "description": "Quran (v2): button that downloads every surah of a reciter."
+  },
+  "quranSpeed": "Speed",
+  "@quranSpeed": {
+    "description": "Quran (v2): playback speed button of the player."
+  },
+  "quranVerses": "{count} verses",
+  "@quranVerses": {
+    "description": "Quran (v2): number of verses of the playing surah.",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "quranDownloading": "Downloading",
+  "@quranDownloading": {
+    "description": "Quran (v2): player download button while the surah downloads, followed by the percentage."
   }
 }

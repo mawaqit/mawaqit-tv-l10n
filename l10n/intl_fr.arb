@@ -736,5 +736,8 @@
   "quranContinue": "Reprendre",
   "quranMushafPage": "Mushaf · page {page}",
   "quranSurahs": "Sourates",
-  "quranDownloadAll": "Tout télécharger"
+  "quranDownloadAll": "Tout télécharger",
+  "quranSpeed": "Vitesse",
+  "quranVerses": "{count} versets",
+  "quranDownloading": "Téléchargement"
 }

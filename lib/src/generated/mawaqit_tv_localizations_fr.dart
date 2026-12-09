@@ -1347,4 +1347,15 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get quranDownloadAll => 'Tout télécharger';
+
+  @override
+  String get quranSpeed => 'Vitesse';
+
+  @override
+  String quranVerses(String count) {
+    return '$count versets';
+  }
+
+  @override
+  String get quranDownloading => 'Téléchargement';
 }

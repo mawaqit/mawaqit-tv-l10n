@@ -735,5 +735,8 @@
   "quranContinue": "متابعة",
   "quranMushafPage": "المصحف · صفحة {page}",
   "quranSurahs": "السور",
-  "quranDownloadAll": "تحميل الكل"
+  "quranDownloadAll": "تحميل الكل",
+  "quranSpeed": "السرعة",
+  "quranVerses": "{count} آية",
+  "quranDownloading": "جارٍ التنزيل"
 }
