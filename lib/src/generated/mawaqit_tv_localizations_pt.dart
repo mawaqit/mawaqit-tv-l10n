@@ -1347,6 +1347,17 @@ class MawaqitTvLocalizationsPt extends MawaqitTvLocalizations {
 
   @override
   String get quranDownloadAll => 'Download all';
+
+  @override
+  String get quranSpeed => 'Speed';
+
+  @override
+  String quranVerses(String count) {
+    return '$count verses';
+  }
+
+  @override
+  String get quranDownloading => 'Downloading';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
