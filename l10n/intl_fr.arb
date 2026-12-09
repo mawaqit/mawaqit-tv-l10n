@@ -734,5 +734,7 @@
   "quranRead": "Lire",
   "quranReadDesc": "Ouvrez le mushaf, page par page.",
   "quranContinue": "Reprendre",
-  "quranMushafPage": "Mushaf · page {page}"
+  "quranMushafPage": "Mushaf · page {page}",
+  "quranSurahs": "Sourates",
+  "quranDownloadAll": "Tout télécharger"
 }

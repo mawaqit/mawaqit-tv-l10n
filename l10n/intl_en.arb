@@ -869,5 +869,13 @@
         "type": "int"
       }
     }
+  },
+  "quranSurahs": "Surahs",
+  "@quranSurahs": {
+    "description": "Quran (v2): title of the surah list."
+  },
+  "quranDownloadAll": "Download all",
+  "@quranDownloadAll": {
+    "description": "Quran (v2): button that downloads every surah of a reciter."
   }
 }

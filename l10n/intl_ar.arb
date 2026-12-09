@@ -733,5 +733,7 @@
   "quranRead": "قراءة",
   "quranReadDesc": "افتح المصحف صفحةً صفحة.",
   "quranContinue": "متابعة",
-  "quranMushafPage": "المصحف · صفحة {page}"
+  "quranMushafPage": "المصحف · صفحة {page}",
+  "quranSurahs": "السور",
+  "quranDownloadAll": "تحميل الكل"
 }

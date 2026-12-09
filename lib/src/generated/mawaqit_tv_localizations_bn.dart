@@ -1341,4 +1341,10 @@ class MawaqitTvLocalizationsBn extends MawaqitTvLocalizations {
   String quranMushafPage(int page) {
     return 'Mushaf · page $page';
   }
+
+  @override
+  String get quranSurahs => 'Surahs';
+
+  @override
+  String get quranDownloadAll => 'Download all';
 }
