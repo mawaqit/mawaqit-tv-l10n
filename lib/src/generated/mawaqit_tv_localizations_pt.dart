@@ -1341,6 +1341,12 @@ class MawaqitTvLocalizationsPt extends MawaqitTvLocalizations {
   String quranMushafPage(int page) {
     return 'Mushaf · page $page';
   }
+
+  @override
+  String get quranSurahs => 'Surahs';
+
+  @override
+  String get quranDownloadAll => 'Download all';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).

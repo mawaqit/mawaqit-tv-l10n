@@ -2788,6 +2788,18 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'Mushaf · page {page}'**
   String quranMushafPage(int page);
+
+  /// Quran (v2): title of the surah list.
+  ///
+  /// In en, this message translates to:
+  /// **'Surahs'**
+  String get quranSurahs;
+
+  /// Quran (v2): button that downloads every surah of a reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Download all'**
+  String get quranDownloadAll;
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {
