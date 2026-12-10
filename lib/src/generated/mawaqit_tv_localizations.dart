@@ -2818,6 +2818,222 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'Downloading'**
   String get quranDownloading;
+
+  /// Quran (v2): reader button that starts auto-scroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-scroll'**
+  String get quranAutoScroll;
+
+  /// Quran (v2): reader button that stops auto-scroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Exit auto-scroll'**
+  String get quranExitAutoScroll;
+
+  /// Quran (v2): reader button that switches between one and two pages.
+  ///
+  /// In en, this message translates to:
+  /// **'Rotate page'**
+  String get quranRotatePage;
+
+  /// Quran (v2): auto-scroll text size button, followed by the percentage.
+  ///
+  /// In en, this message translates to:
+  /// **'Text size'**
+  String get quranTextSize;
+
+  /// Quran (v2): pauses auto-scroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause'**
+  String get quranPause;
+
+  /// Quran (v2): resumes auto-scroll.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get quranResume;
+
+  /// Quran (v2): title of the page number keypad.
+  ///
+  /// In en, this message translates to:
+  /// **'Jump to page'**
+  String get quranJumpToPage;
+
+  /// Quran (v2): hint of the page number keypad.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a page from 1 to {total}.'**
+  String quranJumpHint(String total);
+
+  /// Quran (v2): keypad key that deletes the last digit.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get quranDelete;
+
+  /// Quran (v2): keypad key that opens the typed page.
+  ///
+  /// In en, this message translates to:
+  /// **'Go'**
+  String get quranGo;
+
+  /// Quran (v2): reader button that hides everything but the pages on a dark screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Lights off'**
+  String get quranLightsOff;
+
+  /// Quran (v2): short hint shown when lights off starts.
+  ///
+  /// In en, this message translates to:
+  /// **'Press Back to turn the lights on'**
+  String get quranLightsOffHint;
+
+  /// Quran (v2): title of the reader's saved pages list.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmarks'**
+  String get quranBookmarks;
+
+  /// Quran (v2): toast after bookmarking the shown page.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark added'**
+  String get quranBookmarkAdded;
+
+  /// Quran (v2): toast after removing the bookmark of the shown page.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark removed'**
+  String get quranBookmarkRemoved;
+
+  /// Quran (v2): empty bookmarks list.
+  ///
+  /// In en, this message translates to:
+  /// **'No bookmarks yet'**
+  String get quranNoBookmarks;
+
+  /// Quran (v2): a bookmark's page number.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page}'**
+  String quranPage(String page);
+
+  /// Quran (v2): closes a reader panel.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get quranDone;
+
+  /// Quran (v2): reader button that bookmarks the shown page.
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark page'**
+  String get quranBookmarkPage;
+
+  /// Quran (v2): reader button when the shown page is bookmarked.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove bookmark'**
+  String get quranRemoveBookmark;
+
+  /// Quran (v2): text of the download dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Download once to read offline.'**
+  String get quranDownloadOnce;
+
+  /// Quran (v2): text while the Quran downloads.
+  ///
+  /// In en, this message translates to:
+  /// **'Please keep the app open.'**
+  String get quranKeepAppOpen;
+
+  /// Quran (v2): text while the Quran is extracted.
+  ///
+  /// In en, this message translates to:
+  /// **'Almost ready…'**
+  String get quranAlmostReady;
+
+  /// Quran (v2): cancel button of the download dialog.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get quranCancel;
+
+  /// Quran (v2): title of the dialog shown on a tap in lights off.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn the lights on?'**
+  String get quranLightsOnAsk;
+
+  /// Quran (v2): button that leaves lights off.
+  ///
+  /// In en, this message translates to:
+  /// **'Lights on'**
+  String get quranLightsOn;
+
+  /// Quran (v2): tab of the reader's list that shows the 30 juz.
+  ///
+  /// In en, this message translates to:
+  /// **'Juz'**
+  String get quranJuz;
+
+  /// Quran (v2): first page of a juz.
+  ///
+  /// In en, this message translates to:
+  /// **'Page {page}'**
+  String quranPageNumber(int page);
+
+  /// Quran (v2): reader button that cycles the page colours.
+  ///
+  /// In en, this message translates to:
+  /// **'Mushaf style'**
+  String get quranMushafStyle;
+
+  /// Quran (v2): mushaf style that follows the app theme.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto'**
+  String get quranStyleAuto;
+
+  /// Quran (v2): mushaf style with cream pages and dark text.
+  ///
+  /// In en, this message translates to:
+  /// **'Paper'**
+  String get quranStylePaper;
+
+  /// Quran (v2): mushaf style with dark pages and light text.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get quranStyleDark;
+
+  /// Quran (v2) scheduled listening: the row and picker of the start and end times.
+  ///
+  /// In en, this message translates to:
+  /// **'Listening time'**
+  String get quranListeningTime;
+
+  /// Quran (v2) scheduled listening summary: the daily time window.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day {start}–{end}'**
+  String quranEveryDay(String start, String end);
+
+  /// Quran (v2) scheduled listening summary when scheduling is disabled.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduling is off'**
+  String get quranScheduleOff;
+
+  /// Quran (v2) scheduled listening summary when a random surah plays.
+  ///
+  /// In en, this message translates to:
+  /// **'Random surah'**
+  String get quranRandomSurah;
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {

@@ -1358,4 +1358,120 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get quranDownloading => 'Téléchargement';
+
+  @override
+  String get quranAutoScroll => 'Défilement auto';
+
+  @override
+  String get quranExitAutoScroll => 'Quitter le défilement';
+
+  @override
+  String get quranRotatePage => 'Pivoter la page';
+
+  @override
+  String get quranTextSize => 'Taille du texte';
+
+  @override
+  String get quranPause => 'Pause';
+
+  @override
+  String get quranResume => 'Reprendre';
+
+  @override
+  String get quranJumpToPage => 'Aller à la page';
+
+  @override
+  String quranJumpHint(String total) {
+    return 'Saisissez une page de 1 à $total.';
+  }
+
+  @override
+  String get quranDelete => 'Effacer';
+
+  @override
+  String get quranGo => 'Aller';
+
+  @override
+  String get quranLightsOff => 'Lumières éteintes';
+
+  @override
+  String get quranLightsOffHint => 'Appuyez sur Retour pour rallumer';
+
+  @override
+  String get quranBookmarks => 'Signets';
+
+  @override
+  String get quranBookmarkAdded => 'Signet ajouté';
+
+  @override
+  String get quranBookmarkRemoved => 'Signet supprimé';
+
+  @override
+  String get quranNoBookmarks => 'Aucun signet pour l\'instant';
+
+  @override
+  String quranPage(String page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get quranDone => 'Terminé';
+
+  @override
+  String get quranBookmarkPage => 'Marquer la page';
+
+  @override
+  String get quranRemoveBookmark => 'Retirer le signet';
+
+  @override
+  String get quranDownloadOnce => 'À télécharger une fois pour lire hors ligne.';
+
+  @override
+  String get quranKeepAppOpen => 'Gardez l’application ouverte.';
+
+  @override
+  String get quranAlmostReady => 'Presque prêt…';
+
+  @override
+  String get quranCancel => 'Annuler';
+
+  @override
+  String get quranLightsOnAsk => 'Rallumer les lumières ?';
+
+  @override
+  String get quranLightsOn => 'Rallumer';
+
+  @override
+  String get quranJuz => 'Juz';
+
+  @override
+  String quranPageNumber(int page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get quranMushafStyle => 'Style du mushaf';
+
+  @override
+  String get quranStyleAuto => 'Auto';
+
+  @override
+  String get quranStylePaper => 'Papier';
+
+  @override
+  String get quranStyleDark => 'Sombre';
+
+  @override
+  String get quranListeningTime => 'Heure d\'écoute';
+
+  @override
+  String quranEveryDay(String start, String end) {
+    return 'Chaque jour $start–$end';
+  }
+
+  @override
+  String get quranScheduleOff => 'La programmation est désactivée';
+
+  @override
+  String get quranRandomSurah => 'Sourate aléatoire';
 }
