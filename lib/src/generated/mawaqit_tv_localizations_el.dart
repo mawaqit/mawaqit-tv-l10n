@@ -1358,4 +1358,120 @@ class MawaqitTvLocalizationsEl extends MawaqitTvLocalizations {
 
   @override
   String get quranDownloading => 'Downloading';
+
+  @override
+  String get quranAutoScroll => 'Auto-scroll';
+
+  @override
+  String get quranExitAutoScroll => 'Exit auto-scroll';
+
+  @override
+  String get quranRotatePage => 'Rotate page';
+
+  @override
+  String get quranTextSize => 'Text size';
+
+  @override
+  String get quranPause => 'Pause';
+
+  @override
+  String get quranResume => 'Resume';
+
+  @override
+  String get quranJumpToPage => 'Jump to page';
+
+  @override
+  String quranJumpHint(String total) {
+    return 'Enter a page from 1 to $total.';
+  }
+
+  @override
+  String get quranDelete => 'Delete';
+
+  @override
+  String get quranGo => 'Go';
+
+  @override
+  String get quranLightsOff => 'Lights off';
+
+  @override
+  String get quranLightsOffHint => 'Press Back to turn the lights on';
+
+  @override
+  String get quranBookmarks => 'Bookmarks';
+
+  @override
+  String get quranBookmarkAdded => 'Bookmark added';
+
+  @override
+  String get quranBookmarkRemoved => 'Bookmark removed';
+
+  @override
+  String get quranNoBookmarks => 'No bookmarks yet';
+
+  @override
+  String quranPage(String page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get quranDone => 'Done';
+
+  @override
+  String get quranBookmarkPage => 'Bookmark page';
+
+  @override
+  String get quranRemoveBookmark => 'Remove bookmark';
+
+  @override
+  String get quranDownloadOnce => 'Download once to read offline.';
+
+  @override
+  String get quranKeepAppOpen => 'Please keep the app open.';
+
+  @override
+  String get quranAlmostReady => 'Almost ready…';
+
+  @override
+  String get quranCancel => 'Cancel';
+
+  @override
+  String get quranLightsOnAsk => 'Turn the lights on?';
+
+  @override
+  String get quranLightsOn => 'Lights on';
+
+  @override
+  String get quranJuz => 'Juz';
+
+  @override
+  String quranPageNumber(int page) {
+    return 'Page $page';
+  }
+
+  @override
+  String get quranMushafStyle => 'Mushaf style';
+
+  @override
+  String get quranStyleAuto => 'Auto';
+
+  @override
+  String get quranStylePaper => 'Paper';
+
+  @override
+  String get quranStyleDark => 'Dark';
+
+  @override
+  String get quranListeningTime => 'Listening time';
+
+  @override
+  String quranEveryDay(String start, String end) {
+    return 'Every day $start–$end';
+  }
+
+  @override
+  String get quranScheduleOff => 'Scheduling is off';
+
+  @override
+  String get quranRandomSurah => 'Random surah';
 }

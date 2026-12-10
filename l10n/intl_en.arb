@@ -894,5 +894,168 @@
   "quranDownloading": "Downloading",
   "@quranDownloading": {
     "description": "Quran (v2): player download button while the surah downloads, followed by the percentage."
+  },
+  "quranAutoScroll": "Auto-scroll",
+  "@quranAutoScroll": {
+    "description": "Quran (v2): reader button that starts auto-scroll."
+  },
+  "quranExitAutoScroll": "Exit auto-scroll",
+  "@quranExitAutoScroll": {
+    "description": "Quran (v2): reader button that stops auto-scroll."
+  },
+  "quranRotatePage": "Rotate page",
+  "@quranRotatePage": {
+    "description": "Quran (v2): reader button that switches between one and two pages."
+  },
+  "quranTextSize": "Text size",
+  "@quranTextSize": {
+    "description": "Quran (v2): auto-scroll text size button, followed by the percentage."
+  },
+  "quranPause": "Pause",
+  "@quranPause": {
+    "description": "Quran (v2): pauses auto-scroll."
+  },
+  "quranResume": "Resume",
+  "@quranResume": {
+    "description": "Quran (v2): resumes auto-scroll."
+  },
+  "quranJumpToPage": "Jump to page",
+  "@quranJumpToPage": {
+    "description": "Quran (v2): title of the page number keypad."
+  },
+  "quranJumpHint": "Enter a page from 1 to {total}.",
+  "@quranJumpHint": {
+    "description": "Quran (v2): hint of the page number keypad.",
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "quranDelete": "Delete",
+  "@quranDelete": {
+    "description": "Quran (v2): keypad key that deletes the last digit."
+  },
+  "quranGo": "Go",
+  "@quranGo": {
+    "description": "Quran (v2): keypad key that opens the typed page."
+  },
+  "quranLightsOff": "Lights off",
+  "@quranLightsOff": {
+    "description": "Quran (v2): reader button that hides everything but the pages on a dark screen."
+  },
+  "quranLightsOffHint": "Press Back to turn the lights on",
+  "@quranLightsOffHint": {
+    "description": "Quran (v2): short hint shown when lights off starts."
+  },
+  "quranBookmarks": "Bookmarks",
+  "@quranBookmarks": {
+    "description": "Quran (v2): title of the reader's saved pages list."
+  },
+  "quranBookmarkAdded": "Bookmark added",
+  "@quranBookmarkAdded": {
+    "description": "Quran (v2): toast after bookmarking the shown page."
+  },
+  "quranBookmarkRemoved": "Bookmark removed",
+  "@quranBookmarkRemoved": {
+    "description": "Quran (v2): toast after removing the bookmark of the shown page."
+  },
+  "quranNoBookmarks": "No bookmarks yet",
+  "@quranNoBookmarks": {
+    "description": "Quran (v2): empty bookmarks list."
+  },
+  "quranPage": "Page {page}",
+  "@quranPage": {
+    "description": "Quran (v2): a bookmark's page number.",
+    "placeholders": {
+      "page": {
+        "type": "String"
+      }
+    }
+  },
+  "quranDone": "Done",
+  "@quranDone": {
+    "description": "Quran (v2): closes a reader panel."
+  },
+  "quranBookmarkPage": "Bookmark page",
+  "@quranBookmarkPage": {
+    "description": "Quran (v2): reader button that bookmarks the shown page."
+  },
+  "quranRemoveBookmark": "Remove bookmark",
+  "@quranRemoveBookmark": {
+    "description": "Quran (v2): reader button when the shown page is bookmarked."
+  },
+  "quranDownloadOnce": "Download once to read offline.",
+  "@quranDownloadOnce": {
+    "description": "Quran (v2): text of the download dialog."
+  },
+  "quranKeepAppOpen": "Please keep the app open.",
+  "@quranKeepAppOpen": {
+    "description": "Quran (v2): text while the Quran downloads."
+  },
+  "quranAlmostReady": "Almost ready…",
+  "@quranAlmostReady": {
+    "description": "Quran (v2): text while the Quran is extracted."
+  },
+  "quranCancel": "Cancel",
+  "@quranCancel": {
+    "description": "Quran (v2): cancel button of the download dialog."
+  },
+  "quranLightsOnAsk": "Turn the lights on?",
+  "@quranLightsOnAsk": {
+    "description": "Quran (v2): title of the dialog shown on a tap in lights off."
+  },
+  "quranLightsOn": "Lights on",
+  "@quranLightsOn": {
+    "description": "Quran (v2): button that leaves lights off."
+  },
+  "quranJuz": "Juz",
+  "@quranJuz": {
+    "description": "Quran (v2): tab of the reader's list that shows the 30 juz."
+  },
+  "quranPageNumber": "Page {page}",
+  "@quranPageNumber": {
+    "description": "Quran (v2): first page of a juz.",
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "quranMushafStyle": "Mushaf style",
+  "@quranMushafStyle": {
+    "description": "Quran (v2): reader button that cycles the page colours."
+  },
+  "quranStyleAuto": "Auto",
+  "@quranStyleAuto": {
+    "description": "Quran (v2): mushaf style that follows the app theme."
+  },
+  "quranStylePaper": "Paper",
+  "@quranStylePaper": {
+    "description": "Quran (v2): mushaf style with cream pages and dark text."
+  },
+  "quranStyleDark": "Dark",
+  "@quranStyleDark": {
+    "description": "Quran (v2): mushaf style with dark pages and light text."
+  },
+  "quranListeningTime": "Listening time",
+  "@quranListeningTime": {
+    "description": "Quran (v2) scheduled listening: the row and picker of the start and end times."
+  },
+  "quranEveryDay": "Every day {start}–{end}",
+  "@quranEveryDay": {
+    "description": "Quran (v2) scheduled listening summary: the daily time window.",
+    "placeholders": {
+      "start": {"type": "String", "example": "08:00"},
+      "end": {"type": "String", "example": "20:00"}
+    }
+  },
+  "quranScheduleOff": "Scheduling is off",
+  "@quranScheduleOff": {
+    "description": "Quran (v2) scheduled listening summary when scheduling is disabled."
+  },
+  "quranRandomSurah": "Random surah",
+  "@quranRandomSurah": {
+    "description": "Quran (v2) scheduled listening summary when a random surah plays."
   }
 }
