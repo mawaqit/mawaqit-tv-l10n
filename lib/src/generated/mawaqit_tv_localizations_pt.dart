@@ -1318,6 +1318,21 @@ class MawaqitTvLocalizationsPt extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'Preview the new home screen design';
+
+  @override
+  String get backgroundEffects => 'Background animation';
+
+  @override
+  String get backgroundEffectsDesc => 'Choose a subtle look for a calmer screen';
+
+  @override
+  String get backgroundEffectsFull => 'Full';
+
+  @override
+  String get backgroundEffectsSubtle => 'Subtle';
+
+  @override
+  String get backgroundEffectsOff => 'Off';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).

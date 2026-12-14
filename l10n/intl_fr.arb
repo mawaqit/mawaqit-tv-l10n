@@ -727,5 +727,10 @@
   "hayyaAlaSalah": "حَيَّ عَلَى الصَّلَاةِ",
   "qadQamatiSalah": "قَدْ قَامَتِ الصَّلَاةُ",
   "newDesignV2": "Nouveau design (v2)",
-  "newDesignV2Description": "Aperçu du nouveau design de l'écran d'accueil"
+  "newDesignV2Description": "Aperçu du nouveau design de l'écran d'accueil",
+  "backgroundEffects": "Animation de l'arrière-plan",
+  "backgroundEffectsDesc": "Choisissez un rendu discret pour un écran plus calme",
+  "backgroundEffectsFull": "Complète",
+  "backgroundEffectsSubtle": "Discrète",
+  "backgroundEffectsOff": "Désactivée"
 }

@@ -851,5 +851,13 @@
   "newDesignV2Description": "Preview the new home screen design",
   "@newDesignV2Description": {
     "description": "Settings: line under the new design (v2) switch."
-  }
+  },
+  "backgroundEffects": "Background animation",
+  "@backgroundEffects": {
+    "description": "Settings (v2 design): tile title for the moving glow and calligraphy behind the screens."
+  },
+  "backgroundEffectsDesc": "Choose a subtle look for a calmer screen",
+  "backgroundEffectsFull": "Full",
+  "backgroundEffectsSubtle": "Subtle",
+  "backgroundEffectsOff": "Off"
 }

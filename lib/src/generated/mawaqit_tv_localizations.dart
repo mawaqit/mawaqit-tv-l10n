@@ -2746,6 +2746,36 @@ abstract class MawaqitTvLocalizations {
   /// In en, this message translates to:
   /// **'Preview the new home screen design'**
   String get newDesignV2Description;
+
+  /// Settings (v2 design): tile title for the moving glow and calligraphy behind the screens.
+  ///
+  /// In en, this message translates to:
+  /// **'Background animation'**
+  String get backgroundEffects;
+
+  /// No description provided for @backgroundEffectsDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a subtle look for a calmer screen'**
+  String get backgroundEffectsDesc;
+
+  /// No description provided for @backgroundEffectsFull.
+  ///
+  /// In en, this message translates to:
+  /// **'Full'**
+  String get backgroundEffectsFull;
+
+  /// No description provided for @backgroundEffectsSubtle.
+  ///
+  /// In en, this message translates to:
+  /// **'Subtle'**
+  String get backgroundEffectsSubtle;
+
+  /// No description provided for @backgroundEffectsOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off'**
+  String get backgroundEffectsOff;
 }
 
 class _MawaqitTvLocalizationsDelegate extends LocalizationsDelegate<MawaqitTvLocalizations> {

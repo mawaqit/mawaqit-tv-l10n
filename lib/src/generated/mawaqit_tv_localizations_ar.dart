@@ -1321,4 +1321,19 @@ class MawaqitTvLocalizationsAr extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'معاينة التصميم الجديد للشاشة الرئيسية';
+
+  @override
+  String get backgroundEffects => 'حركة الخلفية';
+
+  @override
+  String get backgroundEffectsDesc => 'اختر مظهرًا هادئًا لشاشة أكثر سكينة';
+
+  @override
+  String get backgroundEffectsFull => 'كاملة';
+
+  @override
+  String get backgroundEffectsSubtle => 'خفيفة';
+
+  @override
+  String get backgroundEffectsOff => 'متوقفة';
 }
