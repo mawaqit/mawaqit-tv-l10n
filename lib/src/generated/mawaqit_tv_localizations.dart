@@ -2882,14 +2882,14 @@ abstract class MawaqitTvLocalizations {
   /// Quran (v2): reader button that hides everything but the pages on a dark screen.
   ///
   /// In en, this message translates to:
-  /// **'Lights off'**
-  String get quranLightsOff;
+  /// **'Full screen'**
+  String get quranFullScreen;
 
-  /// Quran (v2): short hint shown when lights off starts.
+  /// Quran (v2): short hint shown when full screen starts.
   ///
   /// In en, this message translates to:
-  /// **'Press Back to turn the lights on'**
-  String get quranLightsOffHint;
+  /// **'Press Back to exit full screen'**
+  String get quranFullScreenHint;
 
   /// Quran (v2): title of the reader's saved pages list.
   ///
@@ -2963,17 +2963,17 @@ abstract class MawaqitTvLocalizations {
   /// **'Cancel'**
   String get quranCancel;
 
-  /// Quran (v2): title of the dialog shown on a tap in lights off.
+  /// Quran (v2): title of the dialog shown on a tap in full screen.
   ///
   /// In en, this message translates to:
-  /// **'Turn the lights on?'**
-  String get quranLightsOnAsk;
+  /// **'Exit full screen?'**
+  String get quranExitFullScreenAsk;
 
-  /// Quran (v2): button that leaves lights off.
+  /// Quran (v2): button that leaves full screen.
   ///
   /// In en, this message translates to:
-  /// **'Lights on'**
-  String get quranLightsOn;
+  /// **'Exit full screen'**
+  String get quranExitFullScreen;
 
   /// Quran (v2): tab of the reader's list that shows the 30 juz.
   ///

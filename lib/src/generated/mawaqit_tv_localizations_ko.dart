@@ -1392,10 +1392,10 @@ class MawaqitTvLocalizationsKo extends MawaqitTvLocalizations {
   String get quranGo => 'Go';
 
   @override
-  String get quranLightsOff => 'Lights off';
+  String get quranFullScreen => 'Full screen';
 
   @override
-  String get quranLightsOffHint => 'Press Back to turn the lights on';
+  String get quranFullScreenHint => 'Press Back to exit full screen';
 
   @override
   String get quranBookmarks => 'Bookmarks';
@@ -1436,10 +1436,10 @@ class MawaqitTvLocalizationsKo extends MawaqitTvLocalizations {
   String get quranCancel => 'Cancel';
 
   @override
-  String get quranLightsOnAsk => 'Turn the lights on?';
+  String get quranExitFullScreenAsk => 'Exit full screen?';
 
   @override
-  String get quranLightsOn => 'Lights on';
+  String get quranExitFullScreen => 'Exit full screen';
 
   @override
   String get quranJuz => 'Juz';

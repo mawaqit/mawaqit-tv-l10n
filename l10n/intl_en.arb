@@ -940,13 +940,13 @@
   "@quranGo": {
     "description": "Quran (v2): keypad key that opens the typed page."
   },
-  "quranLightsOff": "Lights off",
-  "@quranLightsOff": {
+  "quranFullScreen": "Full screen",
+  "@quranFullScreen": {
     "description": "Quran (v2): reader button that hides everything but the pages on a dark screen."
   },
-  "quranLightsOffHint": "Press Back to turn the lights on",
-  "@quranLightsOffHint": {
-    "description": "Quran (v2): short hint shown when lights off starts."
+  "quranFullScreenHint": "Press Back to exit full screen",
+  "@quranFullScreenHint": {
+    "description": "Quran (v2): short hint shown when full screen starts."
   },
   "quranBookmarks": "Bookmarks",
   "@quranBookmarks": {
@@ -1001,13 +1001,13 @@
   "@quranCancel": {
     "description": "Quran (v2): cancel button of the download dialog."
   },
-  "quranLightsOnAsk": "Turn the lights on?",
-  "@quranLightsOnAsk": {
-    "description": "Quran (v2): title of the dialog shown on a tap in lights off."
+  "quranExitFullScreenAsk": "Exit full screen?",
+  "@quranExitFullScreenAsk": {
+    "description": "Quran (v2): title of the dialog shown on a tap in full screen."
   },
-  "quranLightsOn": "Lights on",
-  "@quranLightsOn": {
-    "description": "Quran (v2): button that leaves lights off."
+  "quranExitFullScreen": "Exit full screen",
+  "@quranExitFullScreen": {
+    "description": "Quran (v2): button that leaves full screen."
   },
   "quranJuz": "Juz",
   "@quranJuz": {
