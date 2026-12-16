@@ -120,7 +120,7 @@ class MawaqitTvLocalizationsFa extends MawaqitTvLocalizations {
   String get mawaqitWelcome => 'به مواقیت خوش آمدید';
 
   @override
-  String get mawaqitDesc => 'سلام علیکم و درود بر شما بخاطر انتخاب مواقیت ، ما اولین شبکه هوشمند مساجد هستیم که از سال 2016 در بیش از 85 کشور دنیا توسط میلیون ها مسلمان استفاده می شود ';
+  String get mawaqitDesc => 'سلام علیکم و درود بر شما بخاطر انتخاب مواقیت ، ما اولین شبکه هوشمند مساجد هستیم که از سال 2016 در بیش از 178 کشور دنیا توسط میلیون ها مسلمان استفاده می شود ';
 
   @override
   String get privacyPolicy => 'حریم خصوصی';
