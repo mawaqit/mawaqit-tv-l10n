@@ -1318,4 +1318,19 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
 
   @override
   String get newDesignV2Description => 'Aperçu du nouveau design de l\'écran d\'accueil';
+
+  @override
+  String get backgroundEffects => 'Animation de l\'arrière-plan';
+
+  @override
+  String get backgroundEffectsDesc => 'Choisissez un rendu discret pour un écran plus calme';
+
+  @override
+  String get backgroundEffectsFull => 'Complète';
+
+  @override
+  String get backgroundEffectsSubtle => 'Discrète';
+
+  @override
+  String get backgroundEffectsOff => 'Désactivée';
 }
