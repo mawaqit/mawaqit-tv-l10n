@@ -120,7 +120,7 @@ class MawaqitTvLocalizationsFa extends MawaqitTvLocalizations {
   String get mawaqitWelcome => 'به مواقیت خوش آمدید';
 
   @override
-  String get mawaqitDesc => 'سلام علیکم و درود بر شما بخاطر انتخاب مواقیت ، ما اولین شبکه هوشمند مساجد هستیم که از سال 2016 در بیش از 85 کشور دنیا توسط میلیون ها مسلمان استفاده می شود ';
+  String get mawaqitDesc => 'سلام علیکم و درود بر شما بخاطر انتخاب مواقیت ، ما اولین شبکه هوشمند مساجد هستیم که از سال 2016 در بیش از 178 کشور دنیا توسط میلیون ها مسلمان استفاده می شود ';
 
   @override
   String get privacyPolicy => 'حریم خصوصی';
@@ -1474,4 +1474,19 @@ class MawaqitTvLocalizationsFa extends MawaqitTvLocalizations {
 
   @override
   String get quranRandomSurah => 'Random surah';
+
+  @override
+  String get backgroundEffects => 'Background animation';
+
+  @override
+  String get backgroundEffectsDesc => 'Choose a subtle look for a calmer screen';
+
+  @override
+  String get backgroundEffectsFull => 'Full';
+
+  @override
+  String get backgroundEffectsSubtle => 'Subtle';
+
+  @override
+  String get backgroundEffectsOff => 'Off';
 }

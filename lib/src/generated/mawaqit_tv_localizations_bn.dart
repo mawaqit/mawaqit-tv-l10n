@@ -1474,4 +1474,19 @@ class MawaqitTvLocalizationsBn extends MawaqitTvLocalizations {
 
   @override
   String get quranRandomSurah => 'Random surah';
+
+  @override
+  String get backgroundEffects => 'Background animation';
+
+  @override
+  String get backgroundEffectsDesc => 'Choose a subtle look for a calmer screen';
+
+  @override
+  String get backgroundEffectsFull => 'Full';
+
+  @override
+  String get backgroundEffectsSubtle => 'Subtle';
+
+  @override
+  String get backgroundEffectsOff => 'Off';
 }

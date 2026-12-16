@@ -120,7 +120,7 @@ class MawaqitTvLocalizationsPl extends MawaqitTvLocalizations {
   String get mawaqitWelcome => 'Witamy w MAWAQIT';
 
   @override
-  String get mawaqitDesc => 'Assalamu Alaikom, i Baraka\'Allah fikom za wybranie MAWAQIT, pierwszej na świecie i #1 sieci Smart Mosque, z której korzystają miliony muzułmanów na całym świecie w ponad 85 krajach od 2016 roku.\n\nZapewniamy Państwu najbardziej zaawansowany Smart Mosque Display, dostępny na wielu urządzeniach (Mobile, Smartwatch, ekrany TV), bez gromadzenia i udostępniania Państwa danych osobowych.\n\nProsimy o wsparcie tego błogosławionego projektu tutaj: https://donate.mawaqit.net\n\nJesteśmy organizacją non-profit, a ten projekt to \"Waqf fi\'sabili Allah\" (darowizna celowa).\n\nDzięki Państwa darom ten projekt jest dostępny dla każdego, wszędzie, całkowicie BEZPŁATNIE, bez REKLAM i bez miesięcznej subskrypcji.\n\nTen projekt nie byłby możliwy bez pomocy Boga, który zgromadził społeczność utalentowanych i pełnych pasji wolontariuszy, którzy pracują dzień i noc, aby zapewnić Państwu jak najlepszą obsługę i najnowocześniejszy system dostępny 24/7.\n\nProszę rozważyć przekazanie darowizny, aby kontynuować ten błogosławiony projekt. Baraka\'Allah fikom za Państwa stałe zaufanie i wsparcie.';
+  String get mawaqitDesc => 'Assalamu Alaikom, i Baraka\'Allah fikom za wybranie MAWAQIT, pierwszej na świecie i #1 sieci Smart Mosque, z której korzystają miliony muzułmanów na całym świecie w ponad 178 krajach od 2016 roku.\n\nZapewniamy Państwu najbardziej zaawansowany Smart Mosque Display, dostępny na wielu urządzeniach (Mobile, Smartwatch, ekrany TV), bez gromadzenia i udostępniania Państwa danych osobowych.\n\nProsimy o wsparcie tego błogosławionego projektu tutaj: https://donate.mawaqit.net\n\nJesteśmy organizacją non-profit, a ten projekt to \"Waqf fi\'sabili Allah\" (darowizna celowa).\n\nDzięki Państwa darom ten projekt jest dostępny dla każdego, wszędzie, całkowicie BEZPŁATNIE, bez REKLAM i bez miesięcznej subskrypcji.\n\nTen projekt nie byłby możliwy bez pomocy Boga, który zgromadził społeczność utalentowanych i pełnych pasji wolontariuszy, którzy pracują dzień i noc, aby zapewnić Państwu jak najlepszą obsługę i najnowocześniejszy system dostępny 24/7.\n\nProszę rozważyć przekazanie darowizny, aby kontynuować ten błogosławiony projekt. Baraka\'Allah fikom za Państwa stałe zaufanie i wsparcie.';
 
   @override
   String get privacyPolicy => 'Polityka prywatności';
@@ -1474,4 +1474,19 @@ class MawaqitTvLocalizationsPl extends MawaqitTvLocalizations {
 
   @override
   String get quranRandomSurah => 'Random surah';
+
+  @override
+  String get backgroundEffects => 'Background animation';
+
+  @override
+  String get backgroundEffectsDesc => 'Choose a subtle look for a calmer screen';
+
+  @override
+  String get backgroundEffectsFull => 'Full';
+
+  @override
+  String get backgroundEffectsSubtle => 'Subtle';
+
+  @override
+  String get backgroundEffectsOff => 'Off';
 }
