@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsKu extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'پشکنین بۆ دڵنیابوونەوە لە هەبوونی نوێکردنەوە';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'ئایا دەتەوێت بەرنامەکە نوێبکەیتەوە؟';
 
   @override

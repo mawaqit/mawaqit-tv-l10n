@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsDa extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Kontroller, om en ny version er tilgængelig';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Vil du opdatere appen?';
 
   @override

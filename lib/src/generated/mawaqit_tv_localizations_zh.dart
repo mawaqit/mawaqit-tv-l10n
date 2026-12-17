@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsZh extends MawaqitTvLocalizations {
   String get checkForNewVersion => '检查新版本是否可用';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => '您想要更新应用程序吗？';
 
   @override

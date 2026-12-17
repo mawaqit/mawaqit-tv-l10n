@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsSq extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Verifikoni nëse është i disponueshëm një version i ri';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Dëshironi të përditësoni aplikacionin?';
 
   @override
