@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsKo extends MawaqitTvLocalizations {
   String get checkForNewVersion => '새 버전이 있는지 확인';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => '앱을 업데이트하시겠습니까?';
 
   @override

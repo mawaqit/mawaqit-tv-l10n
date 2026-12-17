@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsVi extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Kiểm tra xem có phiên bản mới không';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Bạn có muốn cập nhật ứng dụng không?';
 
   @override

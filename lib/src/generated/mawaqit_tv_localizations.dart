@@ -1853,6 +1853,12 @@ abstract class MawaqitTvLocalizations {
   /// **'Check if a new version is available'**
   String get checkForNewVersion;
 
+  /// No description provided for @updateLauncher.
+  ///
+  /// In en, this message translates to:
+  /// **'Update launcher'**
+  String get updateLauncher;
+
   /// No description provided for @wouldYouLikeToUpdate.
   ///
   /// In en, this message translates to:

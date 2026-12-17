@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsHu extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Új verzió elérhetőségének ellenőrzése';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Szeretnéd frissíteni az alkalmazást?';
 
   @override
