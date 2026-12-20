@@ -12,7 +12,8 @@ Crowdin cannot auto-approve AI (or MT) pre-translations, so this script does it:
                  drafts and people's suggestions are left alone. AI output with changed
                  {placeholders} is never approved, and loses its approval if it had one
   merge          after download: keep the repo's text for keys Crowdin did not export or
-                 exported with broken {placeholders}, keep @@locale, skip new language files
+                 exported with broken {placeholders}, keep a distinct Kurdish azkar list,
+                 keep @@locale, skip new language files
   report FILE    write the sync PR body: strings whose approved text is still AI, and
                  what changed in each downloaded intl_*.arb compared with the repo
 
@@ -29,6 +30,7 @@ import re
 import subprocess
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 
@@ -296,6 +298,22 @@ def repo_version(path):
         return None
 
 
+def preserve_kurdish_azkar(old, new):
+    """Keep a known-good list if the merged export repeats a supplication."""
+    keys = [key for key in old if re.fullmatch(r"azkarList[0-9]+", key)]
+    previous = {unicodedata.normalize("NFC", old[key].strip()) for key in keys}
+    if "" in previous or len(previous) != len(keys):
+        return False
+
+    current = [unicodedata.normalize("NFC", new.get(key, "").strip()) for key in keys]
+    nonempty = [text for text in current if text]
+    if len(set(nonempty)) == len(nonempty):
+        return False
+
+    new.update({key: old[key] for key in keys})
+    return True
+
+
 def merge():
     english = json.load(open(FILE))
     for path in sorted(glob.glob(os.path.join(os.path.dirname(FILE), "intl_*.arb"))):
@@ -317,6 +335,8 @@ def merge():
             if key not in new and isinstance(old.get(key), str) and not breaks_build(old[key], source):
                 new[key] = old[key]  # Crowdin exported nothing (hidden/unapproved) or a broken version
                 kept += 1
+        if os.path.basename(path) == "intl_ku.arb" and preserve_kurdish_azkar(old, new):
+            print(f"{path}: kept the repo azkar list because the merged export repeats a supplication")
         # The repo's key order, @@locale and metadata (the Crowdin export drops them); new keys last.
         merged = {}
         for key, value in old.items():
