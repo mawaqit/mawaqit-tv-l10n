@@ -1266,6 +1266,39 @@ class MawaqitTvLocalizationsAr extends MawaqitTvLocalizations {
   String get khutbahInProgress => 'الخطبة جارية · الرجاء الإنصات';
 
   @override
+  String get khutbahSubject => 'موضوع خطبة الجمعة';
+
+  @override
+  String get khutbahSubjectSource => 'مصدر موضوع الخطبة';
+
+  @override
+  String get khutbahSubjectSourceDisabled => 'معطّل';
+
+  @override
+  String get khutbahSubjectSourceOfficialMorocco => 'الموضوع الرسمي في المغرب (تلقائي)';
+
+  @override
+  String get khutbahSubjectSourceManual => 'يدوي';
+
+  @override
+  String get khutbahSubjectCustom => 'موضوع الخطبة المخصّص';
+
+  @override
+  String get khutbahSubjectPreview => 'معاينة موضوع الخطبة';
+
+  @override
+  String get khutbahSubjectBeforeJumua => 'العرض قبل صلاة الجمعة';
+
+  @override
+  String get khutbahSubjectDuringKhutbah => 'العرض أثناء الخطبة';
+
+  @override
+  String get khutbahSubjectLastOfficialUpdate => 'آخر تحديث للموضوع الرسمي';
+
+  @override
+  String get khutbahSubjectOfficialLink => 'عرض المصدر الرسمي';
+
+  @override
   String get streamPoorQuality => 'جودة البث ضعيفة. يرجى الانتظار...';
 
   @override

@@ -1263,6 +1263,39 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get khutbahInProgress => 'Khutbah in progress · please listen in silence';
 
   @override
+  String get khutbahSubject => 'Friday khutbah subject';
+
+  @override
+  String get khutbahSubjectSource => 'Khutbah subject source';
+
+  @override
+  String get khutbahSubjectSourceDisabled => 'Disabled';
+
+  @override
+  String get khutbahSubjectSourceOfficialMorocco => 'Moroccan official subject (automatic)';
+
+  @override
+  String get khutbahSubjectSourceManual => 'Manual';
+
+  @override
+  String get khutbahSubjectCustom => 'Custom khutbah subject';
+
+  @override
+  String get khutbahSubjectPreview => 'Preview khutbah subject';
+
+  @override
+  String get khutbahSubjectBeforeJumua => 'Show before Friday prayer';
+
+  @override
+  String get khutbahSubjectDuringKhutbah => 'Show during the khutbah';
+
+  @override
+  String get khutbahSubjectLastOfficialUpdate => 'Last official subject update';
+
+  @override
+  String get khutbahSubjectOfficialLink => 'View official source';
+
+  @override
   String get streamPoorQuality => 'Stream quality is poor. Please wait...';
 
   @override

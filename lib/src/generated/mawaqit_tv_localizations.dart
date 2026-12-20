@@ -2633,6 +2633,72 @@ abstract class MawaqitTvLocalizations {
   /// **'Khutbah in progress · please listen in silence'**
   String get khutbahInProgress;
 
+  /// TV heading above the subject of the Friday sermon
+  ///
+  /// In en, this message translates to:
+  /// **'Friday khutbah subject'**
+  String get khutbahSubject;
+
+  /// Mosque settings label for choosing how the Friday sermon subject is provided
+  ///
+  /// In en, this message translates to:
+  /// **'Khutbah subject source'**
+  String get khutbahSubjectSource;
+
+  /// Option to disable the khutbah subject display
+  ///
+  /// In en, this message translates to:
+  /// **'Disabled'**
+  String get khutbahSubjectSourceDisabled;
+
+  /// Option to use the weekly sermon subject published by Morocco's Ministry of Habous and Islamic Affairs
+  ///
+  /// In en, this message translates to:
+  /// **'Moroccan official subject (automatic)'**
+  String get khutbahSubjectSourceOfficialMorocco;
+
+  /// Option to enter the khutbah subject manually
+  ///
+  /// In en, this message translates to:
+  /// **'Manual'**
+  String get khutbahSubjectSourceManual;
+
+  /// Text field label for the subject entered by a mosque administrator
+  ///
+  /// In en, this message translates to:
+  /// **'Custom khutbah subject'**
+  String get khutbahSubjectCustom;
+
+  /// Action that previews the subject before publishing it to the TV
+  ///
+  /// In en, this message translates to:
+  /// **'Preview khutbah subject'**
+  String get khutbahSubjectPreview;
+
+  /// Switch to display the khutbah subject before Friday prayer
+  ///
+  /// In en, this message translates to:
+  /// **'Show before Friday prayer'**
+  String get khutbahSubjectBeforeJumua;
+
+  /// Switch to display the subject during the configured Friday sermon period
+  ///
+  /// In en, this message translates to:
+  /// **'Show during the khutbah'**
+  String get khutbahSubjectDuringKhutbah;
+
+  /// Label next to the last successful update time for the Moroccan official subject
+  ///
+  /// In en, this message translates to:
+  /// **'Last official subject update'**
+  String get khutbahSubjectLastOfficialUpdate;
+
+  /// Link to the ministry publication for the displayed khutbah subject
+  ///
+  /// In en, this message translates to:
+  /// **'View official source'**
+  String get khutbahSubjectOfficialLink;
+
   /// Shown while the live stream is unreliable
   ///
   /// In en, this message translates to:
