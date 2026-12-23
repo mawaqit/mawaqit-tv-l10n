@@ -381,6 +381,7 @@
   "surahSelector": "Sélectionner une sourat",
   "checkForUpdates": "Vérifier les mises à jour",
   "checkForNewVersion": "Vérifiez si une nouvelle version est disponible",
+  "updateLauncher": "Mettre à jour le launcher",
   "wouldYouLikeToUpdate": "Souhaitez-vous mettre à jour l'application ?",
   "updateCompleted": "Mise à jour terminée avec succès !",
   "noUpdates": "Aucune mise à jour",

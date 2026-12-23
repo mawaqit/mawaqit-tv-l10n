@@ -427,6 +427,7 @@
   "surahSelector": "Select Surah",
   "checkForUpdates": "Check for Updates",
   "checkForNewVersion": "Check if a new version is available",
+  "updateLauncher": "Update launcher",
   "wouldYouLikeToUpdate": "Would you like to update the app?",
   "updateCompleted": "Update completed successfully!",
   "noUpdates": "No Updates",

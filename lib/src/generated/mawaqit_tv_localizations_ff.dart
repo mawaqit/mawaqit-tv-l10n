@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsFf extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Ƴeew so yamre hesere woodaani';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Aɗa yiɗi hesɗitinde jaaɓngal ngal?';
 
   @override

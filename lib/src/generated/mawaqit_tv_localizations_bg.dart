@@ -855,6 +855,9 @@ class MawaqitTvLocalizationsBg extends MawaqitTvLocalizations {
   String get checkForNewVersion => 'Проверка за наличност на нова версия';
 
   @override
+  String get updateLauncher => 'Update launcher';
+
+  @override
   String get wouldYouLikeToUpdate => 'Искате ли да актуализирате приложението?';
 
   @override
