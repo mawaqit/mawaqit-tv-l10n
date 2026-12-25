@@ -1266,6 +1266,39 @@ class MawaqitTvLocalizationsFr extends MawaqitTvLocalizations {
   String get khutbahInProgress => 'Khoutba en cours · merci d’écouter en silence';
 
   @override
+  String get khutbahSubject => 'Sujet de la khoutba du vendredi';
+
+  @override
+  String get khutbahSubjectSource => 'Source du sujet de la khoutba';
+
+  @override
+  String get khutbahSubjectSourceDisabled => 'Désactivé';
+
+  @override
+  String get khutbahSubjectSourceOfficialMorocco => 'Sujet officiel au Maroc (automatique)';
+
+  @override
+  String get khutbahSubjectSourceManual => 'Manuel';
+
+  @override
+  String get khutbahSubjectCustom => 'Sujet personnalisé de la khoutba';
+
+  @override
+  String get khutbahSubjectPreview => 'Prévisualiser le sujet de la khoutba';
+
+  @override
+  String get khutbahSubjectBeforeJumua => 'Afficher avant la prière du vendredi';
+
+  @override
+  String get khutbahSubjectDuringKhutbah => 'Afficher pendant la khoutba';
+
+  @override
+  String get khutbahSubjectLastOfficialUpdate => 'Dernière mise à jour du sujet officiel';
+
+  @override
+  String get khutbahSubjectOfficialLink => 'Voir la source officielle';
+
+  @override
   String get streamPoorQuality => 'Qualité du direct faible. Veuillez patienter...';
 
   @override

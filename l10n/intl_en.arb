@@ -777,6 +777,50 @@
   "@khutbahInProgress": {
     "description": "Shown under the clock during the Jumua khutbah when there is no live stream"
   },
+  "khutbahSubject": "Friday khutbah subject",
+  "@khutbahSubject": {
+    "description": "TV heading above the subject of the Friday sermon"
+  },
+  "khutbahSubjectSource": "Khutbah subject source",
+  "@khutbahSubjectSource": {
+    "description": "Mosque settings label for choosing how the Friday sermon subject is provided"
+  },
+  "khutbahSubjectSourceDisabled": "Disabled",
+  "@khutbahSubjectSourceDisabled": {
+    "description": "Option to disable the khutbah subject display"
+  },
+  "khutbahSubjectSourceOfficialMorocco": "Moroccan official subject (automatic)",
+  "@khutbahSubjectSourceOfficialMorocco": {
+    "description": "Option to use the weekly sermon subject published by Morocco's Ministry of Habous and Islamic Affairs"
+  },
+  "khutbahSubjectSourceManual": "Manual",
+  "@khutbahSubjectSourceManual": {
+    "description": "Option to enter the khutbah subject manually"
+  },
+  "khutbahSubjectCustom": "Custom khutbah subject",
+  "@khutbahSubjectCustom": {
+    "description": "Text field label for the subject entered by a mosque administrator"
+  },
+  "khutbahSubjectPreview": "Preview khutbah subject",
+  "@khutbahSubjectPreview": {
+    "description": "Action that previews the subject before publishing it to the TV"
+  },
+  "khutbahSubjectBeforeJumua": "Show before Friday prayer",
+  "@khutbahSubjectBeforeJumua": {
+    "description": "Switch to display the khutbah subject before Friday prayer"
+  },
+  "khutbahSubjectDuringKhutbah": "Show during the khutbah",
+  "@khutbahSubjectDuringKhutbah": {
+    "description": "Switch to display the subject during the configured Friday sermon period"
+  },
+  "khutbahSubjectLastOfficialUpdate": "Last official subject update",
+  "@khutbahSubjectLastOfficialUpdate": {
+    "description": "Label next to the last successful update time for the Moroccan official subject"
+  },
+  "khutbahSubjectOfficialLink": "View official source",
+  "@khutbahSubjectOfficialLink": {
+    "description": "Link to the ministry publication for the displayed khutbah subject"
+  },
   "streamPoorQuality": "Stream quality is poor. Please wait...",
   "@streamPoorQuality": {
     "description": "Shown while the live stream is unreliable"
