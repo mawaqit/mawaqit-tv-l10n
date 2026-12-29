@@ -248,7 +248,7 @@ abstract class MawaqitTvLocalizations {
   /// No description provided for @hadithLangDesc.
   ///
   /// In en, this message translates to:
-  /// **'This override  your choice in the admin console, you can chose a different language by screen'**
+  /// **'This overrides your choice in the admin console; you can choose a different language per screen'**
   String get hadithLangDesc;
 
   /// No description provided for @whoops.
