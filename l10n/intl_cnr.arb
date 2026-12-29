@@ -7,7 +7,7 @@
   "languages": "Jezik",
   "appLang": "Jezik aplikacije",
   "descLang": "Molimo odaberite željeni jezik",
-  "hadithLangDesc": "This override  your choice in the admin console, you can chose a different language by screen",
+  "hadithLangDesc": "This overrides your choice in the admin console; you can choose a different language per screen",
   "whoops": "Upss!",
   "noInternet": "Nemate internetsku mrezu",
   "tryAgain": "Pokušajte ponovo",

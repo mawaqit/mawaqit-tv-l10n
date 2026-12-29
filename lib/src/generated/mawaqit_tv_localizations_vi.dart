@@ -33,7 +33,7 @@ class MawaqitTvLocalizationsVi extends MawaqitTvLocalizations {
   String get descLang => 'Molimo odaberite željeni jezik';
 
   @override
-  String get hadithLangDesc => 'This override  your choice in the admin console, you can chose a different language by screen';
+  String get hadithLangDesc => 'This overrides your choice in the admin console; you can choose a different language per screen';
 
   @override
   String get whoops => 'Upss!';
