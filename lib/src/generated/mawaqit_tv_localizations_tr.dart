@@ -204,7 +204,7 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get afterSalahHadith => 'Allahumme Rabbe hâzihid-da\'vetit-tâmme, vessalâtil-kâime, âti Muhammedenil-vesîlete vel-fadîleh, veb\'ashu mekâmen mahmûdenillezî veadteh.';
 
   @override
-  String get alIqama => 'İkâmet ';
+  String get alIqama => 'Kamet';
 
   @override
   String get alAdhan => 'Ezan';
@@ -213,7 +213,7 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get turnOfPhones => 'Lütfen telefonlarınızı kapatın yada sessiz konumuna getirin';
 
   @override
-  String get iqamaIn => 'İkamet kalan süre';
+  String get iqamaIn => 'Kamete kalan süre';
 
   @override
   String get perPrayerRollover => 'Namaz vakti geçişi';
@@ -348,7 +348,7 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get dhuAlhijjah => 'Zilhicce';
 
   @override
-  String get duaaBetweenSalahAndAdhan => 'Peygamber (s.a.s.) şöyle buyurmuştur: “Ezan okunduğunda sema kapıları açılır ve yapılan dualar kabul olur. Kâmet getirildiğinde dua reddedilmez.”';
+  String get duaaBetweenSalahAndAdhan => 'Peygamber (s.a.s.) şöyle buyurmuştur: “Ezan okunduğunda sema kapıları açılır ve yapılan dualar kabul olur. Kamet getirildiğinde dua reddedilmez.”';
 
   @override
   String get salatKhayrMinaNawm => 'Namaz uykudan daha hayırlıdır';
@@ -372,7 +372,7 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get alerts => 'Uyarı';
 
   @override
-  String get iqamaaCountDown => 'İkamet için kalan süre';
+  String get iqamaaCountDown => 'Kamet için kalan süre';
 
   @override
   String get afterAdhanHadith => 'Ezandan Sonra Dua';
@@ -381,7 +381,7 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get afterSalahAzkar => 'Namazdan sonra dua ve tesbih';
 
   @override
-  String get iqama => 'Iqama';
+  String get iqama => 'Kamet';
 
   @override
   String get randomHadith => 'Rastgele bir Zikir';
@@ -1008,10 +1008,10 @@ class MawaqitTvLocalizationsTr extends MawaqitTvLocalizations {
   String get scheduleInOnlineMode => 'Kur’an dinlemeyi planlamak için internete bağlanın';
 
   @override
-  String get duaaBetweenAdhanAndIqamaaTitle => 'Ezân ile İkamet arasında yapılan Dua reddedilmez.';
+  String get duaaBetweenAdhanAndIqamaaTitle => 'Ezân ile Kamet arasında yapılan Dua reddedilmez.';
 
   @override
-  String get duaBetweenAdhanIqamah => 'Ezân ve kâmet arasında yapılan dua reddedilmez.';
+  String get duaBetweenAdhanIqamah => 'Ezân ve kamet arasında yapılan dua reddedilmez.';
 
   @override
   String get processingRequest => 'İstek işleniyor...';
